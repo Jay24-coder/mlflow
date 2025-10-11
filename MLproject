@@ -1,0 +1,30 @@
+name: mlops-project
+
+docker_env:
+  build_context: .
+
+entry_points:
+  main:
+    parameters:
+      train_dir: {type: string, default: "training_set"}
+      test_dir: {type: string, default: "test_set"}
+      image_height: {type: int, default: 150}
+      image_width: {type: int, default: 150}
+      batch_size: {type: int, default: 20}
+      epochs: {type: int, default: 10}
+      learning_rate: {type: float, default: 0.001}
+      test_size: {type: float, default: 0.2}
+      random_state: {type: int, default: 42}
+      output_model: {type: string, default: "artifacts/model/model.keras"}
+    command: >
+      python model.py
+      --train_dir {train_dir}
+      --test_dir {test_dir}
+      --image_height {image_height}
+      --image_width {image_width}
+      --batch_size {batch_size}
+      --epochs {epochs}
+      --learning_rate {learning_rate}
+      --test_size {test_size}
+      --random_state {random_state}
+      --output_model {output_model}
