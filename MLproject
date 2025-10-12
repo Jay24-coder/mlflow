@@ -1,6 +1,7 @@
 name: mlops-project
 
 docker_env:
+  image: mlops-mlflow
   build_context: .
 
 entry_points:

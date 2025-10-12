@@ -22,4 +22,3 @@ RUN pip install --no-cache-dir .
 COPY . /app
 
 # Default is no CMD because MLflow supplies the command from MLproject
-

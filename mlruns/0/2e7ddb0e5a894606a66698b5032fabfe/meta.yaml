@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/2e7ddb0e5a894606a66698b5032fabfe/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2e7ddb0e5a894606a66698b5032fabfe
+run_name: auspicious-toad-47
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760173642024
+status: 1
+tags: []
+user_id: jay
