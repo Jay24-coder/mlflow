@@ -12,3 +12,6 @@ wheels/
 # Data file
 training_set/*
 test_set/*
+
+# Trained model
+my_model.keras
