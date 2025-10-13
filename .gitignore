@@ -15,3 +15,6 @@ test_set/*
 
 # Trained model
 my_model.keras
+models/*
+
+mlruns/*
